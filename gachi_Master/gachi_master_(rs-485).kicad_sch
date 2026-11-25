@@ -1502,6 +1502,12 @@
 		(uuid "125f3a38-f2e6-44c7-b971-a008509c7ca1")
 	)
 	(junction
+		(at 241.3 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "323aac83-553c-43fb-b4ed-0fe58fc228ea")
+	)
+	(junction
 		(at 170.18 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1598,10 +1604,22 @@
 		(uuid "a15232fa-9933-46dd-8329-3a0b2b48d0e2")
 	)
 	(junction
+		(at 241.3 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2420493-760b-4377-9147-949ca3feb661")
+	)
+	(junction
 		(at 306.07 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d4e5cc77-1c1b-44c1-a974-eebd5bf26fd5")
+	)
+	(junction
+		(at 241.3 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d736efc1-fffc-4f04-8854-1774403b4d12")
 	)
 	(junction
 		(at 306.07 184.15)
@@ -1723,6 +1741,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 158.75) (xy 241.3 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "212cbf46-fbef-45f1-bf4f-a1c8bb631c96")
+	)
+	(wire
+		(pts
 			(xy 308.61 171.45) (xy 320.04 171.45)
 		)
 		(stroke
@@ -1813,6 +1841,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 101.6) (xy 256.54 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42e0a9e3-5240-4370-9cfb-640adb9269a5")
+	)
+	(wire
+		(pts
 			(xy 308.61 171.45) (xy 308.61 176.53)
 		)
 		(stroke
@@ -1833,7 +1871,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 101.6) (xy 226.06 101.6)
+			(xy 210.82 101.6) (xy 241.3 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1903,7 +1941,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 147.32) (xy 250.19 147.32)
+			(xy 224.79 147.32) (xy 241.3 147.32)
 		)
 		(stroke
 			(width 0)
@@ -1960,6 +1998,16 @@
 			(type default)
 		)
 		(uuid "632079be-b544-4037-8ac6-d3556edeae37")
+	)
+	(wire
+		(pts
+			(xy 241.3 121.92) (xy 251.46 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "651fdfd0-a60f-41e3-8f36-114ec8be5e90")
 	)
 	(wire
 		(pts
@@ -2053,6 +2101,26 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 147.32) (xy 250.19 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "834ce37d-3e8a-4299-8852-390560c681cb")
+	)
+	(wire
+		(pts
+			(xy 241.3 101.6) (xy 241.3 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8610312c-6708-44f3-88f2-dfd98589c9ed")
+	)
+	(wire
+		(pts
 			(xy 170.18 142.24) (xy 170.18 152.4)
 		)
 		(stroke
@@ -2123,6 +2191,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 118.11) (xy 241.3 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b93ccb3-389a-4d64-96af-c92693f5a397")
+	)
+	(wire
+		(pts
 			(xy 306.07 184.15) (xy 320.04 184.15)
 		)
 		(stroke
@@ -2153,7 +2231,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 121.92) (xy 251.46 121.92)
+			(xy 226.06 121.92) (xy 241.3 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2180,6 +2258,16 @@
 			(type default)
 		)
 		(uuid "b723f143-a998-4881-b776-784f00405217")
+	)
+	(wire
+		(pts
+			(xy 241.3 147.32) (xy 241.3 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8501559-99f7-4e54-a278-ca3de03e717e")
 	)
 	(wire
 		(pts
@@ -2445,7 +2533,7 @@
 	)
 	(global_label "5 В"
 		(shape input)
-		(at 226.06 101.6 0)
+		(at 256.54 101.6 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2455,7 +2543,7 @@
 		)
 		(uuid "ad1cb4e2-05ac-452d-8281-e1776243c1b8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.4923 101.6 0)
+			(at 262.9723 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2711,6 +2799,85 @@
 			(project "gachi_Master"
 				(path "/45c981da-2a3e-4b08-972c-887aae56a7e8"
 					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 241.3 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17007518-975a-4960-b542-0799c2d77766")
+		(property "Reference" "R25"
+			(at 245.872 113.284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2k2"
+			(at 245.872 115.824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 239.522 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 241.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8980e35e-3b2b-40e6-8b4c-beb0dcfcc657")
+		)
+		(pin "2"
+			(uuid "f8c523ae-4156-4ec4-8875-429f88980111")
+		)
+		(instances
+			(project "gachi_Master"
+				(path "/45c981da-2a3e-4b08-972c-887aae56a7e8"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -3443,6 +3610,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDREF")
+		(at 241.3 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c5c8fc3-a349-49e7-88bc-7cce21351c3d")
+		(property "Reference" "#PWR040"
+			(at 241.3 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 241.3 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "720460eb-80a7-411e-bb19-abd287b289e6")
+		)
+		(instances
+			(project "gachi_Master"
+				(path "/45c981da-2a3e-4b08-972c-887aae56a7e8"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Interface_UART:MAX485E")
 		(at 210.82 148.59 0)
 		(unit 1)
@@ -4025,6 +4270,85 @@
 			(project "gachi_Master"
 				(path "/45c981da-2a3e-4b08-972c-887aae56a7e8"
 					(reference "X9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 241.3 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be4f151c-a8cf-4acd-9080-668b0a0917b5")
+		(property "Reference" "R26"
+			(at 245.872 153.924 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2k2"
+			(at 245.872 156.464 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 239.522 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 241.3 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62165342-63af-4fa0-9640-f4b9ff9d92a4")
+		)
+		(pin "2"
+			(uuid "eeee3c5c-296d-4036-8abc-96e7dca3431e")
+		)
+		(instances
+			(project "gachi_Master"
+				(path "/45c981da-2a3e-4b08-972c-887aae56a7e8"
+					(reference "R26")
 					(unit 1)
 				)
 			)

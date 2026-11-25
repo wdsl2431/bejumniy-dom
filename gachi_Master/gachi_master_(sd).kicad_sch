@@ -1412,6 +1412,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 114.3) (xy 182.88 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd072994-cfb0-40db-849e-8dcae3f7971f")
+	)
+	(wire
+		(pts
 			(xy 86.36 105.41) (xy 137.16 105.41)
 		)
 		(stroke
@@ -1449,6 +1459,16 @@
 			(type default)
 		)
 		(uuid "e053708a-0206-494a-abfc-234c0e968b5e")
+	)
+	(wire
+		(pts
+			(xy 182.88 113.03) (xy 180.34 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3b75cd9-5017-49a1-87c3-aab9c71164d5")
 	)
 	(wire
 		(pts
@@ -2624,6 +2644,84 @@
 			(project "gachi_Master"
 				(path "/4d82be97-f5c1-4a93-b27b-502abf83febd"
 					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 182.88 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d4db6b7f-577e-4723-a67f-3073d3c93fca")
+		(property "Reference" "#PWR039"
+			(at 182.88 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 182.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09154aca-2992-47b3-958e-401db11bcb23")
+		)
+		(instances
+			(project "gachi_Master"
+				(path "/4d82be97-f5c1-4a93-b27b-502abf83febd"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
