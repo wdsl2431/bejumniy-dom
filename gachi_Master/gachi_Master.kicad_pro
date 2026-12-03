@@ -526,7 +526,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "master_gerb",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -686,7 +686,7 @@
         "uuid": "2acb42a7-46cb-4560-9dc1-96724f654265"
       }
     ],
-    "used_designators": "BT2,D1,L2,#PWR6,#PWR9-10,#PWR12-44,C13-42,R3-28,U1-2,VD1-13,J1-2,SW1-5,Y1,ZQ2,X8-18",
+    "used_designators": "BT2,D1,L2,#PWR6,#PWR9-10,#PWR12-44,C13-42,R3-28,U1-2,VD1-13,J1-2,SW1-6,Y1,ZQ2,X8-18",
     "variants": []
   },
   "sheets": [
